@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riyadh Lost Pets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Riyadh Lost Pets 🐾</h1>
+        <p>Helping our furry friends find their way home in the capital.</p>
+    </header>
+
+    <main>
+        <section id="report-form">
+            <h2>Report a Lost or Found Pet</h2>
+            <form id="petForm">
+                <input type="text" id="petName" placeholder="Pet Name (if known)" required>
+                <select id="status">
+                    <option value="Lost">Lost</option>
+                    <option value="Found">Found</option>
+                </select>
+                <input type="text" id="location" placeholder="District (e.g., Al-Olaya)" required>
+                <button type="submit">Post Report</button>
+            </form>
+        </section>
+
+        <section id="pet-list">
+            <h2>Recent Reports</h2>
+            <div id="postsContainer">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
